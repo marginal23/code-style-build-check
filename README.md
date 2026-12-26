@@ -69,6 +69,7 @@ powershell -ExecutionPolicy Bypass -File tools\check-style.ps1 -ProjectDir CodeS
 - `CodeStyleCheck.slnx`: решение Visual Studio.
 - `CodeStyleCheck/CodeStyleCheck.vcxproj`: проект с `/W4`, `/WX` и Pre-Build Event.
 - `CodeStyleCheck/Main.cpp`: исходный код программы.
+- `docs/lab02-report.pdf`: отчёт со снимками из Visual Studio (вместо видео).
 - `README.md`: описание проекта.
 - `LICENSE`: лицензия MIT.
 - `.gitignore`: исключения для Visual Studio.
